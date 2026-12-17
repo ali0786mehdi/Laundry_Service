@@ -1,29 +1,5 @@
-# 🧺 Laundry Service Website
+# Laundry service landing page
 
-This is a simple front-end web application designed for a **Laundry Service**.  
-It features a clean and responsive **Hero Section** and **Navigation Bar**, built using only **HTML and CSS**.  
-The goal is to create a user-friendly layout for customers to book laundry services easily.
+A single-page HTML and CSS exercise. Open [index.html](index.html), follow **Explore services**, then try the navigation links at desktop and phone widths. The layout changes at 900 pixels.
 
----
-
-## 🚀 Features
-
-- Fully responsive **Hero Section**
-- Fixed **Navigation Bar** with smooth scrolling
-- Modern clean design using only **HTML + CSS**
-- Call-to-action button ("Book a Service Today")
-- Smooth transition between sections using CSS `scroll-behavior`
-- Ready for hosting via **GitHub Pages**
-
----
-
-## 🏗️ Technologies Used
-
-- **HTML5**
-- **CSS3**
-- *(No external frameworks or libraries used)*
-
----
-
-## 📁 Project Structure
-
+The business and contact details are examples. This page has no booking system. My separate [form exercise](https://github.com/ali0786mehdi/laundarymart) demonstrates browser validation.
